@@ -1,3 +1,5 @@
 /library/
 /Packages/com.ptc.vuforia.engine-10.22.5.tgz
 
+config.bat
+node_modules
